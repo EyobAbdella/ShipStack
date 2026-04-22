@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+
+# Next.js
+apps/web/.next
+apps/web/out
+
+# NestJS
+apps/api/dist
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+
+# OS
+.DS_Store
+
+# prisma
+prisma/migrations/*.db
