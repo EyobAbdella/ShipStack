@@ -11,6 +11,11 @@ const prisma = new PrismaClient({
 });
 
 export const auth = betterAuth({
+  trustedOrigins: [
+    process.env.BETTER_AUTH_URL,
+    'http://localhost:*',
+    'http://127.0.0.1:*',
+  ].filter((origin): origin is string => Boolean(origin)),
   database: prismaAdapter(prisma, {
     provider: 'postgresql', // or "mysql", "sqlite", etc.
   }),
